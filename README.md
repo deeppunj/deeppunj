@@ -65,7 +65,7 @@ From waveguide mode design to assembly yield for fibre-to-chip and chip-to-chip 
 <!-- RECENT:START -->
 ## More projects
 
-Last update: [aerial-vehicle-detection](https://github.com/deeppunj/aerial-vehicle-detection), 2026-11-17
+Last update: [fab-reporting-ba](https://github.com/deeppunj/fab-reporting-ba), 2026-11-26
 
 **[US drug shortages dashboard](https://github.com/deeppunj/powerbi_fda_drug_shortages)**<br>
 Power BI dashboard analyzing 1,141 active shortage listings (69 drugs) by category, manufacturer and duration
@@ -77,6 +77,11 @@ Earlier projects: Goodreads Streamlit app, Tableau dashboards, breast-cancer and
 
 `portfolio-project` `scikit-learn` `streamlit` `tableau`
 
+**[Fab reporting ba](https://github.com/deeppunj/fab-reporting-ba)**<br>
+Business analysis case for a semiconductor pilot line: requirements, KPI dictionary, Kimball star schema, data-quality checks, SQL analysis, Streamlit dashboard and Power BI model. Finds the litho bottleneck and an etch-tool yield excursion. Simulated data.
+
+`business-analysis` `business-intelligence` `data-analytics` `data-modeling` `dax` `kimball` `kpi-dashboard` `manufacturing-analytics` `pandas` `portfolio-project` `postgresql` `power-bi` `python` `semiconductor` `sql` `star-schema` `streamlit` `yield-analysis`
+
 **[Aerial vehicle detection](https://github.com/deeppunj/aerial-vehicle-detection)**<br>
 YOLO11 detector for planes, ships and large vehicles in aerial photos (DOTA). Tiling pipeline, per-class evaluation, Streamlit page.
 
@@ -86,11 +91,6 @@ YOLO11 detector for planes, ships and large vehicles in aerial photos (DOTA). Ti
 Simulates yearly tornado damage in Texas from 25 years of NOAA data. Gives the average year and the 1-in-100 year, with a loss curve, sensitivity checks and a Streamlit dashboard. Python, PostgreSQL. A personal project on public data, not an insurance model.
 
 `catastrophe-modelling` `data-analysis` `matplotlib` `monte-carlo-simulation` `noaa` `numpy` `pandas` `postgresql` `python` `risk-modelling` `sql` `streamlit`
-
-**[Fab reporting ba](https://github.com/deeppunj/fab-reporting-ba)**<br>
-Business analysis case for a semiconductor pilot line: requirements, KPI dictionary, Kimball star schema, data-quality checks, SQL analysis, Streamlit dashboard and Power BI model. Finds the litho bottleneck and an etch-tool yield excursion. Simulated data.
-
-`business-analysis` `business-intelligence` `data-analytics` `data-modeling` `dax` `kimball` `kpi-dashboard` `manufacturing-analytics` `pandas` `portfolio-project` `postgresql` `power-bi` `python` `semiconductor` `sql` `star-schema` `streamlit` `yield-analysis`
 
 <!-- RECENT:END -->
 
