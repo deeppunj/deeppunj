@@ -78,14 +78,14 @@ Earlier projects: Goodreads Streamlit app, Tableau dashboards, breast-cancer and
 `portfolio-project` `scikit-learn` `streamlit` `tableau`
 
 **[Fab reporting ba](https://github.com/deeppunj/fab-reporting-ba)**<br>
-Business analysis case for a semiconductor pilot line: requirements, KPI dictionary, Kimball star schema, data-quality checks, SQL analysis, Streamlit dashboard and Power BI model. Finds the litho bottleneck and an etch-tool yield excursion. Simulated data.
+Business analysis case for a semiconductor pilot line: requirements, KPI dictionary, Kimball star schema, data-quality checks, SQL analysis, Streamlit dashboard and Power BI model. Shows a litho bottleneck and an etch-tool yield excursion planted in the simulated data.
 
 `business-analysis` `business-intelligence` `data-analytics` `data-modeling` `dax` `kimball` `kpi-dashboard` `manufacturing-analytics` `pandas` `portfolio-project` `postgresql` `power-bi` `python` `semiconductor` `sql` `star-schema` `streamlit` `yield-analysis`
 
 **[Aerial vehicle detection](https://github.com/deeppunj/aerial-vehicle-detection)**<br>
 YOLO11 detector for planes, ships and large vehicles in aerial photos (DOTA). Tiling pipeline, per-class evaluation, Streamlit page.
 
-`aerial-imagery` `computer-vision` `dota` `google-colab` `object-detection` `python` `pytorch` `remote-sensing` `streamlit` `ultralytics` `yolo` `yolov11`
+`aerial-imagery` `computer-vision` `dota` `google-colab` `object-detection` `python` `remote-sensing` `streamlit` `ultralytics` `yolo` `yolov11`
 
 **[Storm loss model](https://github.com/deeppunj/storm-loss-model)**<br>
 Simulates yearly tornado damage in Texas from 25 years of NOAA data. Gives the average year and the 1-in-100 year, with a loss curve, sensitivity checks and a Streamlit dashboard. Python, PostgreSQL. A personal project on public data, not an insurance model.
