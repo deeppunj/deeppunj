@@ -65,7 +65,7 @@ From waveguide mode design to assembly yield for fibre-to-chip and chip-to-chip 
 <!-- RECENT:START -->
 ## More projects
 
-Last update: [smart-microscopy-simulation](https://github.com/deeppunj/smart-microscopy-simulation), 2026-12-24
+Last update: [sipho-coupler-study](https://github.com/deeppunj/sipho-coupler-study), 2026-12-28
 
 **[US drug shortages dashboard](https://github.com/deeppunj/powerbi_fda_drug_shortages)**<br>
 Power BI dashboard analyzing 1,141 active shortage listings (69 drugs) by category, manufacturer and duration
