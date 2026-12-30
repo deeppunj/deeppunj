@@ -80,5 +80,5 @@ Lens design in Python: exact ray tracing, real glass data and an optimiser, cros
 | **In personal projects** | SQL (PostgreSQL, Databricks), scikit-learn, YOLO11, OpenCV, MLflow, Streamlit, Power BI, Tableau, Optiland, Git, pytest, GitHub Actions |
 
 <!-- RECENT:START -->
-Last update: [smart-microscopy-simulation](https://github.com/deeppunj/smart-microscopy-simulation), 2026-12-30
+Last update: [punjdeep-website](https://github.com/deeppunj/punjdeep-website), 2026-12-30
 <!-- RECENT:END -->
