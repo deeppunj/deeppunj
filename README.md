@@ -1,111 +1,83 @@
-<h1 align="center">Deep Punj</h1>
+<h1 align="center">Deep Punj, PhD</h1>
 <p align="center">
-  <b>Optical engineer and data scientist · PhD in nano-optics</b><br>
-  I turn measurements and records into tested, explainable models: from photonic devices to real data.
+  <b>Optical engineer · nano-optics PhD · data science and computer vision projects</b>
 </p>
 <p align="center">
   <a href="https://punjdeep.com/">punjdeep.com</a> ·
   <a href="https://www.linkedin.com/in/deeppunj/">LinkedIn</a> ·
-  <a href="mailto:deep.punj@outlook.com">deep.punj@outlook.com</a> ·
-  Ghent, Belgium
+  <a href="https://scholar.google.com/citations?user=aYAGHRoAAAAJ&hl=en">Google Scholar</a> ·
+  <a href="mailto:deep.punj@outlook.com">deep.punj@outlook.com</a>
 </p>
 
----
+I build optical systems and work out what their data is saying. At Ghent University I independently designed and built an in vivo retinal photoporation system that combines an OCT system with two nanosecond lasers, and I write the Python programs that control cameras and stages, analyze images and check the optical setups. Before that: Leiden University, IIT Madras, UC Irvine, KAUST and a PhD at Institut Fresnel, with a first-author paper in *Nature Nanotechnology*.
 
-Ten years of optics research at Institut Fresnel, KAUST, UC Irvine, IIT Madras and Leiden University, and now
-at Ghent University's Faculty of Pharmaceutical Sciences, where I build optical set-ups and the Python behind them:
-instrument control, image analysis and quality checks of laser systems. First-author paper in *Nature Nanotechnology*;
-h-index 13.
+**Open to** data scientist, data analyst, computer vision and optical engineering roles. Based in Ghent, Belgium, and ready to move.
 
-On GitHub I build complete projects in two areas: **data science** on healthcare, industrial and energy data,
-and **photonics** design and packaging.
+## Selected projects
 
-**Open to** data science and ML roles (healthcare, pharma, industry, energy) and optical / photonics engineering roles.
+All personal projects. Each README says where the data comes from, how the result was checked and what it cannot show.
 
----
+<table>
+<tr>
+<td width="50%" valign="top">
+<a href="https://github.com/deeppunj/aerial-vehicle-detection"><img src="https://raw.githubusercontent.com/deeppunj/aerial-vehicle-detection/main/results/09_predictions/P0170_1024_441.jpg" height="210" alt="Parked planes in an aerial photo, each with a detection box"></a><br>
+<b><a href="https://github.com/deeppunj/aerial-vehicle-detection">Aerial vehicle detection</a></b><br>
+YOLO11 finds planes, ships and large vehicles in public aerial photos (precision 0.91, recall 0.89 on validation photos). A second experiment measures what is lost when the pixels get coarser.<br>
+<code>Computer vision</code> <code>YOLO11</code> <code>OpenCV</code>
+</td>
+<td width="50%" valign="top">
+<a href="https://github.com/deeppunj/laser-defect-inspection-ml"><img src="https://raw.githubusercontent.com/deeppunj/laser-defect-inspection-ml/main/reports/figures/example_frames.png" height="210" alt="Thermal camera frames of a laser weld"></a><br>
+<b><a href="https://github.com/deeppunj/laser-defect-inspection-ml">Laser weld defect inspection</a></b><br>
+A Random Forest on thermal camera frames of 97 real welds finds 91% of the bad frames with 5.6% false alarms, always tested on welds it has not seen.<br>
+<code>scikit-learn</code> <code>SHAP</code> <code>pytest</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/deeppunj/fab-reporting-ba"><img src="https://raw.githubusercontent.com/deeppunj/fab-reporting-ba/main/docs/powerbi_report.png" height="210" alt="Power BI report of a simulated pilot line"></a><br>
+<b><a href="https://github.com/deeppunj/fab-reporting-ba">Pilot-line production reporting</a></b><br>
+A simulated semiconductor line with two planted problems, from raw records to a star schema, SQL measures, a Power BI report and a <a href="https://fab-reporting-ba.streamlit.app">live dashboard</a>.<br>
+<code>SQL</code> <code>PostgreSQL</code> <code>Power BI</code>
+</td>
+<td valign="top">
+<a href="https://github.com/deeppunj/battery-dispatch-be"><img src="https://raw.githubusercontent.com/deeppunj/battery-dispatch-be/main/results/representative_dispatch_day.png" height="210" alt="One day of electricity prices with the planned battery schedule"></a><br>
+<b><a href="https://github.com/deeppunj/battery-dispatch-be">Belgian electricity prices and battery dispatch</a></b><br>
+Ten years of public prices, a next-day forecast and a battery schedule. The price error falls from 23.2 to 17.2 EUR/MWh, yet the battery earns only about one point more: a better forecast is not always worth much.<br>
+<code>SQL</code> <code>Databricks</code> <code>CVXPY</code>
+</td>
+</tr>
+<tr>
+<td valign="top">
+<a href="https://github.com/deeppunj/sipho-coupler-study"><img src="https://raw.githubusercontent.com/deeppunj/sipho-coupler-study/main/figures/3_chip_to_chip_tolerance.png" height="150" alt="Coupling loss against chip misalignment"></a><br>
+<b><a href="https://github.com/deeppunj/sipho-coupler-study">Silicon nitride edge coupler</a></b><br>
+Simulation of how precisely a photonic chip must be placed: 96% of chips pass at 0.25 µm scatter, 19% at 1 µm. Extended to a small circuit with an open foundry kit.<br>
+<code>Photonics</code> <code>Monte Carlo</code> <code>gdsfactory</code>
+</td>
+<td valign="top">
+<a href="https://github.com/deeppunj/optical-design-lab"><img src="https://raw.githubusercontent.com/deeppunj/optical-design-lab/main/demo_chromatic.png" height="150" alt="Focus position against wavelength for one lens and for two glasses"></a><br>
+<b><a href="https://github.com/deeppunj/optical-design-lab">Optical design lab</a></b><br>
+Lens design in Python: exact ray tracing, real glass data and an optimiser, cross-checked against Optiland.<br>
+<code>Optics</code> <code>SciPy</code> <code>PySide6</code>
+</td>
+</tr>
+</table>
 
-## Featured projects
+**More projects**
 
-### Data science
+- [Patient finding](https://github.com/deeppunj/patient-finding-synthea): which synthetic patients will be diagnosed with kidney disease next year? The top 10% by risk holds 49% of the cases (PostgreSQL, scikit-learn, MLflow)
+- [Cookie Cats A/B test](https://github.com/deeppunj/cookie-cats-ab-test): 90,189 players, and what moving one waiting point did to the number who came back (SciPy, Streamlit)
+- [Storm loss model](https://github.com/deeppunj/storm-loss-model): how bad is a rare tornado year in Texas, and can a small local language model read the storm reports? (Monte Carlo, Llama 3.2)
+- [US drug shortages](https://github.com/deeppunj/powerbi_fda_drug_shortages): a Power BI dashboard on public FDA data
+- [Light engine colorimetry](https://github.com/deeppunj/Optical-Engineering-Portfolio): which colours can a laser and phosphor projector show? (NumPy, [live app](https://colorimetry-interactive-simulator.streamlit.app/))
 
-**[Patient finding: undiagnosed kidney disease](https://github.com/deeppunj/patient-finding-synthea)** · healthcare<br>
-Which adults will be diagnosed with chronic kidney disease in the next 12 months?
-- Yearly patient snapshots built with SQL in PostgreSQL from 10,000 synthetic health records; features only from the 2 years before each snapshot, checked by leakage tests
-- Rare target (0.5% positive): models compared on PR-AUC, trained on 2019-2023 and tested on 2024-2025, runs tracked in MLflow
-- **Result:** reviewing the top 10% of patients finds 49% of next year's cases; 42% of new patients had an abnormal kidney test a median of 55 months before diagnosis
+**Teaching:** [Light meets Data](https://github.com/deeppunj/light-and-data) is a LinkedIn series that explains one data idea at a time through optics and measurement, with the Python code here.
 
-`Python` `PostgreSQL` `scikit-learn` `MLflow` `Streamlit` `pytest`
-
-**[Laser weld defect inspection](https://github.com/deeppunj/laser-defect-inspection-ml)** · industrial ML, thermal imaging<br>
-Can a thermal camera tell when a laser weld turns defective?
-- 16,362 labelled infrared frames from 97 real welds; 7 physics-based features computed without labels or future frames
-- Random Forest with nested cross-validation split by weld, checked against a leakage baseline; SHAP explanations
-- **Result:** ROC AUC 0.974; 91% of defective frames detected at 5.6% false alarms
-
-`Python` `scikit-learn` `SHAP` `Streamlit` `pytest` `GitHub Actions`
-
-**[Battery dispatch on Belgian electricity prices](https://github.com/deeppunj/battery-dispatch-be)** · energy, forecasting + optimisation<br>
-How much can a battery earn when it is scheduled from price forecasts instead of known prices?
-- Day-ahead price forecast (gradient boosting) on 10 years of hourly prices, chronological train / validation / test split
-- Daily battery schedule as a linear program (CVXPY), made from forecasts only and settled at real 2024 prices
-- **Result:** forecast error 17.2 vs 23.2 EUR/MWh for the same-hour-yesterday baseline; 73.5% of the perfect-foresight profit, only about 1 point above the baseline
-
-`Python` `pandas` `scikit-learn` `CVXPY`
-
-### Photonics
-
-**[SiN edge-coupler study](https://github.com/deeppunj/sipho-coupler-study)** · silicon photonics, packaging<br>
-From waveguide mode design to assembly yield for fibre-to-chip and chip-to-chip coupling at 1550 nm.
-- Finite-difference mode solver checked against the exact slab solution; misalignment, gap loss and Monte Carlo assembly yield
-- Gaussian-process surrogate for the process window; expanded-beam micro-optic relay ray-traced in Optiland; test-chip DOE layout in GDS
-- **Result:** 0.43 dB coupling to UHNA7 fibre; at a 1 dB spec, 96% assembly yield at 0.25 µm placement accuracy vs 19% at 1 µm
-
-`Python` `NumPy/SciPy` `Optiland` `gdstk` `pytest` `GitHub Actions`
-
-<!-- RECENT:START -->
-## More projects
-
-Last update: [sipho-coupler-study](https://github.com/deeppunj/sipho-coupler-study), 2026-12-28
-
-**[US drug shortages dashboard](https://github.com/deeppunj/powerbi_fda_drug_shortages)**<br>
-Power BI dashboard analyzing 1,141 active shortage listings (69 drugs) by category, manufacturer and duration
-
-`data-analysis` `data-visualization` `powerbi`
-
-**[Earlier data projects](https://github.com/deeppunj/portfolio-projects_old)**<br>
-Earlier projects: Goodreads Streamlit app, Tableau dashboards, breast-cancer and banknote classifiers
-
-`portfolio-project` `scikit-learn` `streamlit` `tableau`
-
-**[Storm loss model](https://github.com/deeppunj/storm-loss-model)**<br>
-Simulates yearly tornado damage in Texas from 25 years of NOAA data. Gives the average year and the 1-in-100 year, with a loss curve, sensitivity checks and a Streamlit dashboard. Python, PostgreSQL. A personal project on public data, not an insurance model.
-
-`catastrophe-modelling` `data-analysis` `matplotlib` `monte-carlo-simulation` `noaa` `numpy` `pandas` `postgresql` `python` `risk-modelling` `sql` `streamlit`
-
-**[Fab reporting ba](https://github.com/deeppunj/fab-reporting-ba)**<br>
-Business analysis case for a semiconductor pilot line: requirements, KPI dictionary, Kimball star schema, data-quality checks, SQL analysis, Streamlit dashboard and Power BI model. Shows a litho bottleneck and an etch-tool yield excursion planted in the simulated data.
-
-`business-analysis` `business-intelligence` `data-analytics` `data-modeling` `dax` `kimball` `kpi-dashboard` `manufacturing-analytics` `pandas` `portfolio-project` `postgresql` `power-bi` `python` `semiconductor` `sql` `star-schema` `streamlit` `yield-analysis`
-
-**[Aerial vehicle detection](https://github.com/deeppunj/aerial-vehicle-detection)**<br>
-YOLO11 detector for planes, ships and large vehicles in aerial photos (DOTA). Tiling pipeline, per-class evaluation, Streamlit page.
-
-`aerial-imagery` `computer-vision` `dota` `google-colab` `object-detection` `python` `remote-sensing` `streamlit` `ultralytics` `yolo` `yolov11`
-
-<!-- RECENT:END -->
-
----
-
-## Skills
+## Tools
 
 | | |
 |---|---|
-| **Data science** | Python (pandas, NumPy, SciPy, scikit-learn), SQL (PostgreSQL), feature engineering, leakage-safe validation, imbalanced classification, time-series forecasting, linear optimisation, SHAP |
-| **Engineering** | MLflow, pytest, GitHub Actions, Git, Streamlit, Power BI, Tableau |
-| **Photonics and optics** | Waveguide mode solving, FDTD (Lumerical), COMSOL, Optiland, GDS layout, lasers, OCT, microscopy, nanofabrication (FIB, SEM) |
+| **At work and in research** | Python (NumPy, pandas, SciPy, Matplotlib), MATLAB, lasers, OCT, confocal and STED microscopy, Lumerical FDTD, COMSOL, FIB and SEM |
+| **In personal projects** | SQL (PostgreSQL, Databricks), scikit-learn, YOLO11, OpenCV, MLflow, Streamlit, Power BI, Tableau, Optiland, Git, pytest, GitHub Actions |
 
-## How I work
-- **Evaluation that can't cheat:** data split by time (patients, prices) or by group (welds), and always compared with a simple baseline or an exact result
-- **Reproducible:** one environment file per project, fixed seeds, data downloaded or generated by script
-- **Tested:** pytest checks for leakage and physics, run on GitHub Actions where the project allows it
-- **Written up honestly:** every README states the result, how it was measured and its limitations
+<!-- RECENT:START -->
+<!-- RECENT:END -->

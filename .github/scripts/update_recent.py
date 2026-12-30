@@ -1,6 +1,6 @@
 """Rewrite the block between the RECENT markers in README.md.
 
-Shows a "More projects" section in the same style as "Featured projects":
+Shows new projects that are not described by hand in the README yet:
 only repos tagged with the topic "portfolio" that have a description, not the featured ones.
 The other topics of the repo are shown as tool tags.
 
@@ -14,20 +14,29 @@ import urllib.request
 USER = "deeppunj"
 TOPIC = "portfolio"
 
-# already in "Featured projects", not listed again
+# these are already described by hand in the README, so they are not listed again
 FEATURED = {
-    "patient-finding-synthea",
+    "aerial-vehicle-detection",
     "laser-defect-inspection-ml",
+    "fab-reporting-ba",
     "battery-dispatch-be",
     "sipho-coupler-study",
+    "optical-design-lab",
+    "patient-finding-synthea",
+    "cookie-cats-ab-test",
+    "storm-loss-model",
+    "powerbi_fda_drug_shortages",
+    "Optical-Engineering-Portfolio",
+    "light-and-data",
+    "portfolio-projects_old",
 }
 
 # readable titles, also the order they are shown in. repos not in here come after, newest first,
 # with a title made from the repo name
-TITLES = {
-    "powerbi_fda_drug_shortages": "US drug shortages dashboard",
-    "portfolio-projects_old": "Earlier data projects",
-}
+TITLES = {}
+
+# show only the first few topics of a repo, a long row of tags is hard to read
+MAX_TAGS = 4
 
 req = urllib.request.Request(
     f"https://api.github.com/users/{USER}/repos?per_page=100&sort=pushed",
@@ -59,7 +68,7 @@ if repos:
 
 lines = []
 if more:
-    lines += ["## More projects", ""]
+    lines += ["## New", ""]
     if last_update:
         lines += [last_update, ""]
     for r in more:
@@ -67,7 +76,7 @@ if more:
         lines.append(r["description"].strip())
         tags = [t for t in r.get("topics", []) if t != TOPIC]
         if tags:
-            lines += ["", " ".join(f"`{t}`" for t in tags)]
+            lines += ["", " ".join(f"`{t}`" for t in tags[:MAX_TAGS])]
         lines.append("")
 elif last_update:
     lines.append(last_update)
