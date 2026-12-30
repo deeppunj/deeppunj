@@ -48,7 +48,7 @@ Ten years of public prices, a next-day forecast and a battery schedule. The pric
 </tr>
 <tr>
 <td valign="top">
-<a href="https://github.com/deeppunj/sipho-coupler-study"><img src="https://raw.githubusercontent.com/deeppunj/sipho-coupler-study/main/figures/3_chip_to_chip_tolerance.png" height="150" alt="Coupling loss against chip misalignment"></a><br>
+<a href="https://github.com/deeppunj/sipho-coupler-study"><img src="https://raw.githubusercontent.com/deeppunj/sipho-coupler-study/master/figures/3_chip_to_chip_tolerance.png" height="150" alt="Coupling loss against chip misalignment"></a><br>
 <b><a href="https://github.com/deeppunj/sipho-coupler-study">Silicon nitride edge coupler</a></b><br>
 Simulation of how precisely a photonic chip must be placed: 96% of chips pass at 0.25 µm scatter, 19% at 1 µm. Extended to a small circuit with an open foundry kit.<br>
 <code>Photonics</code> <code>Monte Carlo</code> <code>gdsfactory</code>
